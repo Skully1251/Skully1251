@@ -1,5 +1,5 @@
 <h1 align='center'>Hi 👋, I'm Om Negi</h1>
-<h3 align="center">B.Tech (2nd Year) | FullStack Engineer | DSA-Focused</h3>
+<h3 align="center">B.Tech (3rd Year) | FullStack Engineer | DSA-Focused</h3>
 
 <p align="center">
   <a href="https://leetcode.com/u/Om-Negi/">LeetCode</a> •
